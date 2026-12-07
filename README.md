@@ -16,6 +16,7 @@ dask, pyarrow, and any other consumer of the registry.
 [![fsspec](https://img.shields.io/badge/fsspec-%3E%3D2023.1.0-orange.svg)](https://filesystem-spec.readthedocs.io/)
 [![GitHub Release](https://img.shields.io/github/v/release/bbeckley-hub/saurus-fsspec.svg)](https://github.com/bbeckley-hub/saurus-fsspec/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862987.svg)](https://doi.org/10.5281/zenodo.24862987)
 
 ---
 
@@ -240,8 +241,13 @@ pytest
 
 ## Citation
 
-If you use `saurus-fsspec` in your research, please cite the underlying
-SAURUS resource:
+If you use `saurus-fsspec` in your research, please cite the package:
+
+> Beckley B. saurus-fsspec: an fsspec filesystem for streaming SAURUS
+> *Staphylococcus aureus* surveillance data into pandas. Zenodo. 2026.
+> doi:10.5281/zenodo.24862987 (concept doi:10.5281/zenodo.24862986)
+
+and the underlying SAURUS resource:
 
 > Beckley B, Olalekan A, Afeke I, Amarh V. SAURUS: an interactive web
 > resource for typing-based genome retrieval in *Staphylococcus aureus*.
