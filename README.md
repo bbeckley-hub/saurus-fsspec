@@ -12,6 +12,7 @@ dask, pyarrow, and any other consumer of the registry.
 
 [![PyPI](https://img.shields.io/pypi/v/saurus-fsspec.svg)](https://pypi.org/project/saurus-fsspec/)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/saurus-fsspec.svg)](https://pypi.org/project/saurus-fsspec/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/saurus-fsspec?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/saurus-fsspec)
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://pypi.org/project/saurus-fsspec/)
 [![fsspec](https://img.shields.io/badge/fsspec-%3E%3D2023.1.0-orange.svg)](https://filesystem-spec.readthedocs.io/)
 [![GitHub Release](https://img.shields.io/github/v/release/bbeckley-hub/saurus-fsspec.svg)](https://github.com/bbeckley-hub/saurus-fsspec/releases)
